@@ -2,3 +2,6 @@
 * [[Quickstart]]
 * [[Parameters]]
 * [[modules and compilation]]
+
+## Contributing
+* [[Running Tests]]
