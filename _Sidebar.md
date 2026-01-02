@@ -1,3 +1,5 @@
+[[Home]]
+
 ## Set Up
 * [[Quickstart]]
 * [[Parameters]]
