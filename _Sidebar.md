@@ -4,4 +4,4 @@
 * [[modules and compilation]]
 
 ## Contributing
-* [[Tests Suite]]
+* [[Test Suite]]
